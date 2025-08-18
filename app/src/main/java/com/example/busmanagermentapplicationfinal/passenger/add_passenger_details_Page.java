@@ -109,7 +109,7 @@ public class add_passenger_details_Page extends AppCompatActivity implements Pay
 
     public void startPayment() {
         Checkout checkout = new Checkout();
-        checkout.setKeyID("rzp_test_jr3QNNykkgQT1R");
+        checkout.setKeyID("/*Razorpay key*/");
 
         try {
             JSONObject options = new JSONObject();
